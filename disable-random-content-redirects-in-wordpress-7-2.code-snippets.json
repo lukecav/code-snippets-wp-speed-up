@@ -1,0 +1,15 @@
+{
+  "generator": "Code Snippets v4.1.1",
+  "date_created": "2026-12-04 20:19",
+  "snippets": [
+    {
+      "id": 22,
+      "name": "Disable random content redirects in WordPress 7.2",
+      "code": "add_filter( 'wp_enable_random_content_redirect', '__return_false' );",
+      "modified": "2026-12-04 20:18:46",
+      "created_by": 3,
+      "updated_by": 3,
+      "language": "php"
+    }
+  ]
+}
